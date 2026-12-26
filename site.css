@@ -480,4 +480,4 @@ div.soon{width:100%;max-width:1120px}
 .lightbox img{background-size:contain}
 .card video{background:#000}
 
-.hero-text{text-align:center}.hero-text h1 span{display:block;margin-top:20px;font:var(--type-lead);font-size:clamp(17px,1.7vw,24px);line-height:1.4;letter-spacing:0}.hero .shade{background:linear-gradient(0deg,rgba(7,7,7,.92) 0%,rgba(7,7,7,.55) 38%,rgba(7,7,7,.05) 70%)}
+.hero-text{text-align:center}.hero-text h1 span{display:block;margin-top:20px;font:var(--type-lead);font-size:clamp(17px,1.7vw,24px);line-height:1.4;letter-spacing:0}.hero{justify-content:center}.hero .hero-text{padding:0 0 32px}.hero .shade{background:linear-gradient(0deg,rgba(7,7,7,.9) 0%,rgba(7,7,7,0) 30%),radial-gradient(ellipse 60% 45% at 50% 48%,rgba(7,7,7,.8) 0%,rgba(7,7,7,.62) 50%,rgba(7,7,7,.05) 100%)}
