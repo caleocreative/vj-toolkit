@@ -185,7 +185,7 @@ function start(){
     <div class="dl"><a class="btn" href="${DOWNLOAD.mac}">Download for Mac <span class="mono">M1 or newer</span></a><a class="btn ghost" href="${DOWNLOAD.win}">Download for Windows <span class="mono">64-bit</span></a></div>
     <div class="first"><h3>The first start</h3>
       <p>VJ Toolkit has no paid certificate from Apple or Microsoft, so your computer warns you once.</p>
-      <div class="first-2"><div><h4>Mac</h4><p>Open VJ Toolkit and close the message. Then go to System Settings, Privacy &amp; Security, scroll to the bottom and click Open Anyway. On macOS 13 and 14, right-click the app and choose Open.</p></div>
+      <div class="first-2"><div><h4>Mac</h4><p>Open VJ Toolkit once. macOS says it wasn't opened: click Done, not Move to Trash. Then go to System Settings, Privacy &amp; Security, scroll down to Security and click Open Anyway, then Open Anyway again. The button is only there for about an hour, and your Mac asks for your password. On macOS 13 and 14, right-click the app and choose Open.</p></div>
       <div><h4>Windows</h4><p>If Windows says it protected your PC, click More info, then Run anyway. If Smart App Control is on, Windows 11 blocks VJ Toolkit and it can't be installed.</p></div></div>
     </div>
   </div></section>`;
