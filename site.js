@@ -183,12 +183,20 @@ function start(){
       <ul><li>You download one launcher, then install and update the tools and plug-ins from its Vault.</li><li>Questions or a bug? Join the <a href="https://discord.gg/YCPWBJKJgm">Discord server</a>.</li></ul>
       <p class="fine">VJ Toolkit is free software under the GNU General Public License v3.0. Please read the <a href="#disclaimer">disclaimer</a> before you use it.</p></div>
     <div class="dl"><a class="btn" href="${DOWNLOAD.mac}">Download for Mac <span class="mono">M1 or newer</span></a><a class="btn ghost" href="${DOWNLOAD.win}">Download for Windows <span class="mono">64-bit</span></a></div>
+    <div class="hw" id="hw"><div class="hw-h"><h3>What your computer needs</h3><div class="seg" role="group" aria-label="Your system"><button type="button" data-hw="win">Windows</button><button type="button" data-hw="mac">Mac</button></div></div>
+      <div class="hw-3"><div><h4>Minimum</h4><p data-for="win">Windows 10 (64-bit), 4&nbsp;cores, 8&nbsp;GB memory, built-in graphics, 1&nbsp;GB free disk space</p><p data-for="mac">macOS 13, M1, 8&nbsp;GB memory, 1&nbsp;GB free disk space</p></div><div><h4>Recommended</h4><p data-for="win">Windows 11, 6&nbsp;cores, 16&nbsp;GB memory, built-in graphics, 1&nbsp;GB free on an SSD</p><p data-for="mac">macOS 14, M2, 16&nbsp;GB memory, 1&nbsp;GB free disk space</p></div><div><h4>With Resolume on the same computer</h4><p data-for="win">Windows 11, 8&nbsp;cores, 32&nbsp;GB memory, Nvidia RTX 4070, 1&nbsp;GB free on an M.2 SSD</p><p data-for="mac">macOS 14, M2 Max, 32&nbsp;GB memory, 1&nbsp;GB free disk space</p></div></div>
+      <p class="hw-tip">During a show, open only the tools you need and close prep tools like ReMapper before doors. Timebox, Crash Guard and Desklock keep working with their window closed.</p></div>
     <div class="first"><h3>The first start</h3>
       <p>VJ Toolkit has no paid certificate from Apple or Microsoft, so your computer warns you once.</p>
       <div class="first-2"><div><h4>Mac</h4><p>Open VJ Toolkit once. macOS says it wasn't opened: click Done, not Move to Trash. Then go to System Settings, Privacy &amp; Security, scroll down to Security and click Open Anyway, then Open Anyway again. The button is only there for about an hour, and your Mac asks for your password. On macOS 13 and 14, right-click the app and choose Open.</p></div>
       <div><h4>Windows</h4><p>If Windows says it protected your PC, click More info, then Run anyway. If Smart App Control is on, Windows 11 blocks VJ Toolkit and it can't be installed.</p></div></div>
     </div>
   </div></section>`;
+
+  const hw = document.getElementById('hw');
+  const hwShow = os => { hw.dataset.os = os; hw.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.hw === os)); };
+  hw.addEventListener('click', e => { const b = e.target.closest('button'); if (b) hwShow(b.dataset.hw); });
+  hwShow(OS);
 
   const tablist = APP.querySelector('.tabs');
   tablist.addEventListener('click', e => { const b = e.target.closest('[role=tab]'); if (b) { showTab(b.dataset.t); history.replaceState(null, '', '#' + b.dataset.t); } });
