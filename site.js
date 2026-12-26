@@ -180,7 +180,7 @@ function start(){
 
   <section class="band" id="get"><div class="wrap get">
     <div><h2>Download</h2>
-      <ul><li>You download one launcher, then install and update the tools and plug-ins from its Vault.</li></ul>
+      <ul><li>You download one launcher, then install and update the tools and plug-ins from its Vault.</li><li>Questions or a bug? Join the <a href="https://discord.gg/YCPWBJKJgm">Discord server</a>.</li></ul>
       <p class="fine">VJ Toolkit is free software under the GNU General Public License v3.0. Please read the <a href="#disclaimer">disclaimer</a> before you use it.</p></div>
     <div class="dl"><a class="btn" href="${DOWNLOAD.mac}">Download for Mac <span class="mono">M1 or newer</span></a><a class="btn ghost" href="${DOWNLOAD.win}">Download for Windows <span class="mono">64-bit</span></a></div>
     <div class="first"><h3>The first start</h3>
