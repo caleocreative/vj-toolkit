@@ -112,7 +112,7 @@ function start(){
     <picture><source media="(max-width:700px)" srcset="media/hero-m.avif"><img class="bg" src="media/hero-l.avif" srcset="${HERO}" sizes="max(100vw, 178vh)" fetchpriority="high" alt=""></picture>
     <div class="shade"></div>
     <div class="wrap hero-text">
-      <h1>VJ Toolkit:<br>Free tools and<br>plug-ins for Resolume</h1>
+      <h1>VJ Toolkit <span>Free tools and plug-ins for Resolume</span></h1>
     </div>
   </section>
 
