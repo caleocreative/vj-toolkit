@@ -477,8 +477,8 @@ div.soon{width:100%;max-width:1120px}
 
 .first{grid-column:1/-1;border-top:1px solid var(--ln);padding-top:28px}.first h3{font-size:19px;margin:0 0 8px}.first h4{font-size:15px;margin:0 0 6px;color:var(--t1)}.first p{font:var(--type-small);color:var(--t2);margin:0;max-width:62ch}.first-2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:20px}@media(max-width:700px){.first-2{grid-template-columns:1fr;gap:20px}}
 
+.hw{grid-column:1/-1;border-top:1px solid var(--ln);padding-top:28px}.hw h3{font-size:19px}.hw h4{font-size:15px;margin:0 0 6px;color:var(--t1)}.hw p{font:var(--type-small);color:var(--t2);max-width:62ch;text-wrap:pretty}.hw .hw-tip{margin-top:20px}.hw-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}.hw-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.hw[data-os=win] [data-for=mac],.hw[data-os=mac] [data-for=win]{display:none}@media(max-width:700px){.hw-3{grid-template-columns:1fr;gap:20px}}
+
 .zoom img{height:auto;background:var(--s1)}
 .lightbox img{background-size:contain}
 .card video{background:#000}
-
-.hw{grid-column:1/-1;border-top:1px solid var(--ln);padding-top:28px}.hw h3{font-size:19px}.hw h4{font-size:15px;margin:0 0 6px;color:var(--t1)}.hw p{font:var(--type-small);color:var(--t2);max-width:62ch;text-wrap:pretty}.hw .hw-tip{margin-top:20px}.hw-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}.hw-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.hw[data-os=win] [data-for=mac],.hw[data-os=mac] [data-for=win]{display:none}@media(max-width:700px){.hw-3{grid-template-columns:1fr;gap:20px}}
